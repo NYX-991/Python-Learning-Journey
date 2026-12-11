@@ -238,3 +238,18 @@ A beginner Python game where the player guesses which of two randomly selected a
 ## Course Progress
 
 Day 14 of my Python learning journey
+
+# Coffee Machine Project
+A command-line simulation of a coffee machine that manages ingredient inventory, processes coin payments, tracks profit, and serves drinks until turned off.
+
+## What I Learned
+- Modular function design and return values
+- Conditional checks for resource shortages and payment validation
+- Working with nested dictionaries and floating-point currency formatting
+
+## Example:
+Built a console-based coffee machine that prompts the user for a drink (espresso, latte, or cappuccino), verifies water, milk, and coffee availability, calculates coin totals, dispenses the drink with change, and supports report and off commands.
+
+## Course Progress
+
+Day 15 of my Python learning journey

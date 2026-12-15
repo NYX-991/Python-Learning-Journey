@@ -253,3 +253,21 @@ Built a console-based coffee machine that prompts the user for a drink (espresso
 ## Course Progress
 
 Day 15 of my Python learning journey
+
+# Coffee Machine Using OOP
+
+A coffee machine program that simulates a real coffee machine using Object-Oriented Programming (OOP). Users can select drinks, check available resources, make payments, and generate machine reports.
+
+## What I Learned
+
+* Object-Oriented Programming (OOP)
+* Classes and Objects
+* Importing classes from different modules
+* Using methods and attributes
+* While loops and conditional statements
+* User input and menu-driven programs
+* Resource management and payment processing
+
+## Course Progress
+
+Day 16 of my Python learning journey.

@@ -271,3 +271,23 @@ A coffee machine program that simulates a real coffee machine using Object-Orien
 ## Course Progress
 
 Day 16 of my Python learning journey.
+
+# Quiz Game 
+
+A beginner-friendly Python quiz game that tests users with True/False questions about computer science. The program uses Object-Oriented Programming (OOP) to manage questions, track scores, and navigate through the quiz.
+
+## What I Learned
+
+* Object-Oriented Programming (OOP)
+* Classes and Objects
+* Creating and using custom modules
+* Importing classes and data from different files
+* Working with lists and dictionaries
+* Nested data structures
+* For loops and while loops
+* Building a question bank
+* Managing quiz logic using classes
+
+## Course Progress
+
+Day 17 of my Python learning journey.

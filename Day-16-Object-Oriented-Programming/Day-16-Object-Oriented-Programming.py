@@ -34,7 +34,7 @@ while is_on:
         is_on = False
     elif choice == "report":
         coffee_maker.report()
-        money_machine.report()
+        money_machine.report()  
     else:   
         drink = menu.find_drink(choice)
         if drink and coffee_maker.is_resource_sufficient(drink):

@@ -291,3 +291,32 @@ A beginner-friendly Python quiz game that tests users with True/False questions 
 ## Course Progress
 
 Day 17 of my Python learning journey.
+
+# Turtle Graphics 
+
+A beginner-friendly Python project exploring Turtle Graphics through five exercises and a creative Hirst Painting project. Using Python's Turtle module, I learned to create geometric shapes, draw patterns, generate random movements, and experiment with colors to create visual artwork.
+
+## What I Learned
+
+* Turtle Graphics and Python's Turtle module
+* Drawing squares and dashed lines
+* Creating different geometric shapes
+* Implementing random walks using loops
+* Creating colorful spirograph patterns
+* Working with RGB color values
+* Using random colors to generate patterns
+* Creating Damien Hirst-inspired dot paintings
+* Understanding angles, directions, and turtle movement
+
+## Projects & Exercises
+
+1. Draw a Square
+2. Draw a Dashed Line
+3. Draw Different Shapes
+4. Create a Random Walk
+5. Create a Spirograph
+6. Hirst Painting
+
+## Course Progress
+
+Day 18 of my Python learning journey.

@@ -320,3 +320,28 @@ A beginner-friendly Python project exploring Turtle Graphics through five exerci
 ## Course Progress
 
 Day 18 of my Python learning journey.
+
+# Turtle Graphics Games 
+
+A beginner-friendly Python project featuring two interactive games built using Python's Turtle Graphics module: an Etch-A-Sketch drawing game and a Turtle Racing game. The project explores keyboard controls, event listeners, user interaction, and randomization to create fun and interactive applications.
+
+## What I Learned
+
+* Using Python's Turtle Graphics module
+* Handling keyboard events and user input
+* Using event listeners for interactive controls
+* Creating functions to control turtle movement
+* Understanding higher-order functions
+* Using randomization in games
+* Working with loops and conditional statements
+* Creating interactive applications using OOP concepts
+* Managing screen updates and user interactions
+
+## Projects
+
+1. **Etch-A-Sketch Game:** An interactive drawing game where users control a turtle using keyboard keys to draw on the screen.
+2. **Turtle Racing Game:** A racing game where multiple turtles compete, with the winner determined by random movement.
+
+## Course Progress
+
+Day 19 of my Python learning journey.

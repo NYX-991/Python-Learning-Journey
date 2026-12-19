@@ -345,3 +345,25 @@ A beginner-friendly Python project featuring two interactive games built using P
 ## Course Progress
 
 Day 19 of my Python learning journey.
+
+# Snake Game 
+
+A classic Snake Game built using Python's Turtle Graphics module. The player controls a snake that moves around the screen, eats food, and grows longer while trying to avoid colliding with the walls or its own body. The project uses Object-Oriented Programming (OOP) to organise the game components and manage game logic.
+
+## What I Learned
+
+* Object-Oriented Programming (OOP)
+* Creating and managing classes and objects
+* Working with custom Python modules
+* Using Turtle Graphics to build an interactive game
+* Handling keyboard events and user input
+* Using loops and conditional statements
+* Implementing collision detection
+* Managing snake movement and growth
+* Working with screen updates and animation
+* Tracking scores and managing game states
+* Reading and writing data using files
+
+## Course Progress
+
+Days 20–21 of my Python learning journey.
